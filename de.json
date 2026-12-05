@@ -276,6 +276,11 @@
             },
             "messages": "",
             "mutes": "",
+            "network": {
+                "selectNetwork": "",
+                "spreadRestriction": "",
+                "unspreadRestriction": ""
+            },
             "noRestrictions": "",
             "profileHistory": "",
             "profileHistoryHeader": "",
@@ -383,7 +388,8 @@
             "selfInteract": "",
             "telegramRestrictedSending": "",
             "userIsAdmin": "",
-            "userIsAnonymousAdmin": ""
+            "userIsAnonymousAdmin": "",
+            "zeroNetworks": ""
         },
         "fileStatus": {
             "approved": "",

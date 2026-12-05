@@ -276,6 +276,11 @@
             },
             "messages": "Повідомлень: {{messages}}",
             "mutes": "",
+            "network": {
+                "selectNetwork": "",
+                "spreadRestriction": "",
+                "unspreadRestriction": ""
+            },
             "noRestrictions": "Немає обмежень",
             "profileHistory": "",
             "profileHistoryHeader": "",
@@ -384,7 +389,8 @@
             "selfInteract": "",
             "telegramRestrictedSending": "",
             "userIsAdmin": "",
-            "userIsAnonymousAdmin": ""
+            "userIsAnonymousAdmin": "",
+            "zeroNetworks": ""
         },
         "fileStatus": {
             "approved": "",

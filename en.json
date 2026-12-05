@@ -277,6 +277,11 @@
             },
             "messages": "Messages: {{messages}}",
             "mutes": "Mutes:",
+            "network": {
+                "selectNetwork": "Select a network for spreading",
+                "spreadRestriction": "Spread restriction across network",
+                "unspreadRestriction": "Cancel network spread"
+            },
             "noRestrictions": "No restrictions",
             "profileHistory": "Profile changes history",
             "profileHistoryHeader": "Changes of profile {{id}}:",
@@ -385,7 +390,8 @@
             "selfInteract": "You have specified me as a user; please verify that this is correct.",
             "telegramRestrictedSending": "Due to Telegram restrictions, the message cannot be sent!",
             "userIsAdmin": "The action failed because the user is an administrator!",
-            "userIsAnonymousAdmin": "The action failed because the user is an anonymous chat administrator."
+            "userIsAnonymousAdmin": "The action failed because the user is an anonymous chat administrator.",
+            "zeroNetworks": "Chat didn't connected to any network!"
         },
         "fileStatus": {
             "approved": "Confirmed by the moderation team",
