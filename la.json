@@ -462,6 +462,7 @@
             "duration": "",
             "kick": "Moderator {{user}} calce de usuario {{restricted}} ratione \"{{reason}}\"",
             "mute": "Moderator {{user}} confusa del usuario {{restricted}} ratione \"{{reason}}\"",
+            "network": "",
             "note": "Nota for {{restricted}} cum textu \"{{reason}}\" creata",
             "participantId": "Bannum in gradu Telegram API ferre non potuit, informationes de scandalo servatae sunt in charta usoris.",
             "reason": "",

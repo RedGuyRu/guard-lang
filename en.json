@@ -463,6 +463,7 @@
             "duration": "for {{duration}}",
             "kick": "Moderator {{user}} kicked user {{restricted}}",
             "mute": "Moderator {{user}} muted user {{restricted}}",
+            "network": "Network restriction",
             "note": "Note for {{restricted}} with text \"{{reason}}\" created",
             "participantId": "Failed to issue a ban at the Telegram API level, the blocking information is saved in the user card.",
             "reason": "with reason \"{{reason}}\"",
